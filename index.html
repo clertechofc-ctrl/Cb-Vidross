@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CB Vidros | Sacadas, Box, Janelas e Manutenção em Santo André</title>
+  <meta name="description" content="CB Vidros em Santo André - SP. Montagem e manutenção de sacadas, box para banheiro, janelas de vidro e projetos sob medida. Solicite orçamento pelo WhatsApp." />
+
+  <style>
+    :root{
+      --bg:#061017;
+      --bg2:#0b1822;
+      --glass:#102231;
+      --card:#0f1d28;
+      --text:#f4fbff;
+      --muted:#a9bbc8;
+      --line:rgba(255,255,255,.12);
+      --cyan:#62d8ff;
+      --cyan2:#2f9ed1;
+      --blue:#1c5d85;
+      --silver:#d9e6ef;
+      --gold:#c9a866;
+      --whats:#25d366;
+      --shadow:0 28px 80px rgba(0,0,0,.42);
+      --max:1180px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+    a{text-decoration:none;color:inherit}
+    button,input,select,textarea{font:inherit}
+    .container{width:min(100% - 34px,var(--max));margin:0 auto}
+
+    .topbar{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(6,16,23,.86);border-bottom:1px solid var(--line);backdrop-filter:blur(16px)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:14px;min-width:245px}
+    .logo{width:62px;height:62px;position:relative;display:grid;place-items:center;border-radius:18px;background:linear-gradient(145deg,#0d1e2b,#08131c);border:1px solid rgba(98,216,255,.28);box-shadow:0 0 0 3px rgba(98,216,255,.05),0 18px 42px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.06);overflow:hidden}
+    .logo-ring{position:absolute;inset:8px;border-radius:12px;border:1px solid rgba(201,168,102,.30)}
+    .logo-shine{position:absolute;width:120px;height:18px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:rotate(-35deg);left:-40px;top:10px;animation:logoShine 4.5s ease-in-out infinite}
+    .logo-text{position:relative;z-index:2;font-family:Georgia,serif;font-size:24px;font-weight:800;letter-spacing:-1px;color:#ffffff;text-shadow:0 0 14px rgba(98,216,255,.18)}
+    @keyframes logoShine{0%,45%{transform:translateX(-20px) rotate(-35deg);opacity:.25}65%{transform:translateX(70px) rotate(-35deg);opacity:.75}100%{transform:translateX(120px) rotate(-35deg);opacity:.1}}
+    .brand strong{display:block;font-size:17px;line-height:1.1}.brand small{display:block;margin-top:4px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.5px}
+    .navlinks{display:flex;align-items:center;gap:26px;color:#d7e7ef;font-size:14px}.navlinks a{opacity:.76;transition:.2s}.navlinks a:hover{opacity:1;color:#fff}
+
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.07);color:#fff;font-weight:850;cursor:pointer;transition:.25s;white-space:nowrap;border-radius:999px}
+    .btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.12)}
+    .btn.primary{background:linear-gradient(135deg,var(--cyan2),var(--cyan));color:#03121a;border-color:transparent;box-shadow:0 0 18px rgba(98,216,255,.20),0 16px 38px rgba(47,158,209,.20)}
+    .btn.whats{background:var(--whats);color:#06120a;border-color:transparent;box-shadow:0 16px 40px rgba(37,211,102,.20)}
+    .btn.dark{background:rgba(0,0,0,.28);border-color:rgba(98,216,255,.18)}
+    .menu-btn{display:none;width:48px;padding:0}.mobile-menu{display:none;position:fixed;top:78px;left:0;right:0;background:rgba(6,16,23,.98);border-bottom:1px solid var(--line);padding:16px 24px}.mobile-menu.open{display:block}.mobile-menu a{display:block;padding:14px 0;border-bottom:1px solid var(--line);color:#fff}
+
+    .hero{min-height:100vh;display:flex;align-items:center;padding:126px 0 72px;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(6,16,23,.98),rgba(6,16,23,.82) 44%,rgba(6,16,23,.34)),linear-gradient(180deg,rgba(6,16,23,.06),#061017 96%),url('imagens/hero-cbvidros.jpg') center/cover no-repeat,linear-gradient(120deg,#102231,#061017)}
+    .hero:before{content:"";position:absolute;right:0;top:78px;bottom:0;width:54%;background:linear-gradient(135deg,rgba(255,255,255,.12) 0 8%,transparent 8% 18%,rgba(98,216,255,.16) 18% 24%,transparent 24% 37%,rgba(255,255,255,.10) 37% 43%,transparent 43%),radial-gradient(circle at 58% 30%,rgba(255,255,255,.30),transparent 12%),radial-gradient(circle at 78% 58%,rgba(98,216,255,.24),transparent 14%),linear-gradient(180deg,#183244,#07131c);clip-path:polygon(12% 0,100% 0,100% 100%,0 100%);opacity:.92}
+    .hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(98,216,255,.44),transparent)}
+    .hero-content{position:relative;z-index:2;max-width:790px}.kicker{display:inline-flex;align-items:center;gap:12px;color:#ddf6ff;text-transform:uppercase;letter-spacing:2.6px;font-size:12px;font-weight:900;margin-bottom:24px}.kicker:before{content:"";width:46px;height:1px;background:var(--cyan);box-shadow:0 0 12px rgba(98,216,255,.55)}
+    h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(42px,6.3vw,86px);font-weight:500;line-height:.98;letter-spacing:-2.3px;margin-bottom:22px}.lead{color:#d7e7ef;font-size:clamp(17px,2vw,22px);max-width:700px;margin-bottom:30px}.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+    .hero-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;width:min(100%,740px);background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12);box-shadow:var(--shadow);border-radius:22px;overflow:hidden}.hero-stat{padding:20px;background:rgba(10,23,33,.78);backdrop-filter:blur(8px)}.hero-stat strong{display:block;font-size:22px;line-height:1}.hero-stat span{display:block;margin-top:7px;color:var(--muted);font-size:13px}
+
+    .hero-slider{background:linear-gradient(180deg,#07131c 0%,#061017 100%);padding:34px 0 26px;overflow:hidden;position:relative}
+    .hero-slider:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 30%,rgba(98,216,255,.10),transparent 20%),radial-gradient(circle at 82% 70%,rgba(201,168,102,.08),transparent 20%);pointer-events:none}
+    .slider-head{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:end;margin-bottom:20px;position:relative;z-index:2}.slider-head p{color:var(--muted)}
+    .slider-wrap{position:relative;z-index:2;mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent)}
+    .slider-track{display:flex;gap:16px;width:max-content;animation:slideLoop 34s linear infinite}.hero-slider:hover .slider-track{animation-play-state:paused}
+    @keyframes slideLoop{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    .slide-card{flex:0 0 320px;height:400px;border-radius:28px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,.10);background:#102231;box-shadow:0 18px 42px rgba(0,0,0,.28)}
+    .slide-card:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.66)),var(--img);background-size:cover;background-position:center;transition:.5s ease}.slide-card:hover:before{transform:scale(1.06)}
+    .slide-info{position:absolute;left:20px;right:20px;bottom:20px;z-index:2}.slide-info small{display:block;color:var(--gold);text-transform:uppercase;letter-spacing:1.6px;font-size:11px;font-weight:900;margin-bottom:8px}.slide-info strong{display:block;color:#fff;font-size:24px;line-height:1.1}
+    .slide1{--img:url('imagens/sacada-vidro.jpg')}.slide2{--img:url('imagens/box-banheiro.jpg')}.slide3{--img:url('imagens/janela-vidro.jpg')}.slide4{--img:url('imagens/porta-vidro.jpg')}.slide5{--img:url('imagens/projeto-vidro.jpg')}.slide6{--img:url('imagens/manutencao-vidro.jpg')}
+
+    section{padding:90px 0}.section-head{display:grid;grid-template-columns:.88fr 1.12fr;align-items:end;gap:32px;margin-bottom:38px}.label{display:inline-flex;align-items:center;gap:10px;color:var(--gold);text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:900;margin-bottom:12px}.label:before{content:"";width:34px;height:1px;background:var(--gold)}h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(32px,4.5vw,58px);line-height:1.05;font-weight:500;letter-spacing:-1.2px}.section-head p,.muted{color:var(--muted)}
+
+    .services{background:#061017}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{position:relative;min-height:330px;border:1px solid rgba(255,255,255,.10);background:#102231;overflow:hidden;border-radius:26px;box-shadow:0 16px 46px rgba(0,0,0,.20);transition:.25s}.service:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.72)),var(--photo);background-size:cover;background-position:center;transition:.55s}.service:hover{transform:translateY(-6px);border-color:rgba(98,216,255,.36)}.service:hover:before{transform:scale(1.06);filter:brightness(1.06)}.service-info{position:absolute;z-index:2;left:22px;right:22px;bottom:22px}.service-info small{display:block;color:var(--gold);text-transform:uppercase;letter-spacing:1.8px;font-size:11px;margin-bottom:8px;font-weight:900}.service-info strong{display:block;font-size:24px;line-height:1.1;margin-bottom:8px}.service-info span{color:#d7e7ef;font-size:14px}.service-info a{margin-top:16px;display:inline-flex;color:#fff;font-weight:900;border-bottom:1px solid rgba(98,216,255,.6)}
+    .s1{--photo:url('imagens/sacada-vidro.jpg')}.s2{--photo:url('imagens/box-banheiro.jpg')}.s3{--photo:url('imagens/janela-vidro.jpg')}.s4{--photo:url('imagens/manutencao-vidro.jpg')}.s5{--photo:url('imagens/projeto-vidro.jpg')}.s6{--photo:url('imagens/porta-vidro.jpg')}
+
+    .about{background:linear-gradient(180deg,#061017,#0b1822)}.about-layout{display:grid;grid-template-columns:.96fr 1.04fr;gap:38px;align-items:center}.about-photo{min-height:520px;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:30px;background:linear-gradient(180deg,rgba(0,0,0,.04),rgba(0,0,0,.56)),url('imagens/destaque-cbvidros.jpg') center/cover no-repeat,linear-gradient(135deg,#183244,#07131c)}.about-card{border-left:3px solid var(--cyan);padding:32px 0 32px 34px}.about-card p{color:#d7e7ef;margin-top:18px;font-size:17px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}.feature{border:1px solid var(--line);background:rgba(255,255,255,.04);padding:20px;border-radius:20px}.feature strong{display:block;margin-bottom:8px}.feature span{color:var(--muted);font-size:14px}
+
+    .process{background:#07131c}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:24px;padding:24px;transition:.25s}.step:hover{transform:translateY(-5px);border-color:rgba(98,216,255,.35);box-shadow:0 0 26px rgba(98,216,255,.08)}.step b{width:42px;height:42px;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan2),var(--cyan));color:#03121a;border-radius:14px;margin-bottom:18px}.step h3{font-size:20px;margin-bottom:8px}.step p{color:var(--muted);font-size:15px}
+
+    .gallery{background:#061017}.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.work{position:relative;min-height:300px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#102231}.work:nth-child(1){grid-column:span 2}.work:nth-child(4){grid-column:span 2}.work:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.06),rgba(0,0,0,.68)),var(--art);background-size:cover;background-position:center;transition:.55s}.work:hover:before{transform:scale(1.06)}.work-info{position:absolute;z-index:2;left:22px;right:22px;bottom:22px}.work-info small{display:block;color:var(--gold);letter-spacing:1.8px;text-transform:uppercase;font-size:11px;font-weight:900;margin-bottom:8px}.work-info strong{font-size:22px;line-height:1.1}.g1{--art:url('imagens/galeria-1.jpg')}.g2{--art:url('imagens/galeria-2.jpg')}.g3{--art:url('imagens/galeria-3.jpg')}.g4{--art:url('imagens/galeria-4.jpg')}.g5{--art:url('imagens/galeria-5.jpg')}.g6{--art:url('imagens/galeria-6.jpg')}
+
+    .quote{background:linear-gradient(90deg,rgba(6,16,23,.96),rgba(6,16,23,.78)),radial-gradient(circle at 20% 40%,rgba(98,216,255,.18),transparent 20%),linear-gradient(135deg,#102231,#061017);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.quote-box{display:grid;grid-template-columns:1fr .86fr;gap:28px;align-items:start}.quote-copy p{color:#d7e7ef;font-size:18px;margin-top:18px;max-width:650px}.form{background:rgba(244,251,255,.98);color:#07131c;padding:26px;box-shadow:var(--shadow);border-radius:24px}.form h3{font-size:26px;margin-bottom:8px}.form p{color:#536777;margin-bottom:18px}.field{display:grid;gap:7px;margin-bottom:13px}.field label{font-size:13px;font-weight:900;color:#193142}.field input,.field select,.field textarea{width:100%;border:1px solid #cfdde6;background:#fff;padding:13px 14px;outline:none;border-radius:12px}.field input:focus,.field select:focus,.field textarea:focus{border-color:rgba(98,216,255,.75);box-shadow:0 0 0 4px rgba(98,216,255,.12)}.field textarea{resize:vertical;min-height:92px}.form .btn{width:100%;margin-top:8px}
+
+    .contact{background:#0b1822}.contact-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px}.panel{background:#102231;border:1px solid var(--line);padding:30px;border-radius:24px}.stars{color:#ffc857;letter-spacing:2px;font-size:22px;margin:12px 0}.contact-list{list-style:none;display:grid;gap:14px;color:var(--muted)}.contact-list b{color:#fff}.map{margin-top:18px;min-height:300px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,rgba(98,216,255,.10),rgba(255,255,255,.03)),repeating-linear-gradient(0deg,transparent 0 36px,rgba(255,255,255,.045) 37px),repeating-linear-gradient(90deg,transparent 0 36px,rgba(255,255,255,.045) 37px),#102231;display:grid;place-items:center;text-align:center;padding:28px}.map strong{display:block;font-size:26px;margin-bottom:8px}.map span{color:var(--muted)}
+
+    .faq{background:#061017}.faq-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}details{background:#102231;border:1px solid var(--line);padding:20px;border-radius:20px}summary{cursor:pointer;font-weight:900}details p{color:var(--muted);margin-top:12px}.footer{background:#061009;border-top:3px solid var(--whats);padding:46px 0 100px}.footer-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;color:#cbd7cb}.footer strong{color:#fff;display:block;margin-bottom:12px;font-size:18px}.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:30px;padding-top:20px;color:#a9b7a9;font-size:14px}.whatsapp-float{position:fixed;right:18px;bottom:18px;z-index:49;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:0 22px;background:var(--whats);color:#06120a;font-weight:900;box-shadow:0 18px 46px rgba(37,211,102,.28);border-radius:999px}
+
+    @media(max-width:1080px){.service-grid{grid-template-columns:repeat(2,1fr)}.process-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:980px){$1.slider-head{grid-template-columns:1fr}}.menu-btn{display:inline-flex}.hero{min-height:auto;padding-top:132px}.hero:before{width:100%;opacity:.35}.hero-bar,.section-head,.about-layout,.quote-box,.contact-layout{grid-template-columns:1fr}.features{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,1fr)}.work:nth-child(1),.work:nth-child(4){grid-column:span 1}.footer-grid{grid-template-columns:1fr}}
+    @media(max-width:620px){$1.hero-slider{padding:24px 0 14px}.slide-card{flex:0 0 260px;height:330px}.slide-info strong{font-size:20px}}.brand{min-width:auto}.brand small{display:none}.logo{width:48px;height:48px}.hero-actions .btn{width:100%}.hero-bar,.service-grid,.process-grid,.gallery-grid,.faq-grid{grid-template-columns:1fr}section{padding:64px 0}.about-card{padding-left:22px}.whatsapp-float{left:12px;right:12px}.service,.work{min-height:270px}}
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a href="#inicio" class="brand">
+        <div class="logo"><span class="logo-ring"></span><span class="logo-shine"></span><span class="logo-text">CB</span></div>
+        <div><strong>CB Vidros</strong><small>Sacadas • Box • Janelas</small></div>
+      </a>
+      <nav class="navlinks">
+        <a href="#destaques">Destaques</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#orcamento">Orçamento</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn primary" href="https://wa.me/5511940365195?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20CB%20Vidros%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noreferrer">Solicitar Orçamento</a>
+      <button class="btn dark menu-btn" id="menuBtn" type="button">☰</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu"><a href="#destaques">Destaques</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#galeria">Galeria</a><a href="#orcamento">Orçamento</a><a href="#contato">Contato</a></div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-content">
+        <div class="kicker">Vidraçaria em Santo André</div>
+        <h1>Montagem e manutenção de sacadas, box e janelas</h1>
+        <p class="lead">Soluções em vidro para residências e ambientes sob medida, com atendimento direto, acabamento profissional e orçamento pelo WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="https://wa.me/5511940365195?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20CB%20Vidros%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noreferrer">Pedir orçamento</a>
+          <a class="btn dark" href="#servicos">Ver serviços</a>
+        </div>
+        <div class="hero-bar">
+          <div class="hero-stat"><strong>Sacadas</strong><span>Montagem e manutenção</span></div>
+          <div class="hero-stat"><strong>Box</strong><span>Banheiros sob medida</span></div>
+          <div class="hero-stat"><strong>Janelas</strong><span>Vidros e esquadrias</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero-slider" id="destaques">
+      <div class="container">
+        <div class="slider-head">
+          <div>
+            <div class="label">Destaques</div>
+            <h2>Projetos e serviços em vidro com visual premium</h2>
+          </div>
+          <p>Veja alguns dos principais serviços da CB Vidros em uma vitrine deslizante logo abaixo da abertura do site.</p>
+        </div>
+      </div>
+
+      <div class="slider-wrap">
+        <div class="slider-track">
+          <article class="slide-card slide1"><div class="slide-info"><small>Sacadas</small><strong>Sacadas de vidro</strong></div></article>
+          <article class="slide-card slide2"><div class="slide-info"><small>Banheiro</small><strong>Box de banheiro</strong></div></article>
+          <article class="slide-card slide3"><div class="slide-info"><small>Janelas</small><strong>Janelas de vidro</strong></div></article>
+          <article class="slide-card slide4"><div class="slide-info"><small>Portas</small><strong>Portas de vidro</strong></div></article>
+          <article class="slide-card slide5"><div class="slide-info"><small>Projetos</small><strong>Vidros sob medida</strong></div></article>
+          <article class="slide-card slide6"><div class="slide-info"><small>Manutenção</small><strong>Serviços técnicos</strong></div></article>
+
+          <article class="slide-card slide1"><div class="slide-info"><small>Sacadas</small><strong>Sacadas de vidro</strong></div></article>
+          <article class="slide-card slide2"><div class="slide-info"><small>Banheiro</small><strong>Box de banheiro</strong></div></article>
+          <article class="slide-card slide3"><div class="slide-info"><small>Janelas</small><strong>Janelas de vidro</strong></div></article>
+          <article class="slide-card slide4"><div class="slide-info"><small>Portas</small><strong>Portas de vidro</strong></div></article>
+          <article class="slide-card slide5"><div class="slide-info"><small>Projetos</small><strong>Vidros sob medida</strong></div></article>
+          <article class="slide-card slide6"><div class="slide-info"><small>Manutenção</small><strong>Serviços técnicos</strong></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="servicos">
+      <div class="container">
+        <div class="section-head"><div><div class="label">Serviços</div><h2>Vidros para deixar seu ambiente mais bonito e funcional</h2></div><p>Cards com os principais serviços da CB Vidros, cada um com chamada direta para orçamento no WhatsApp.</p></div>
+        <div class="service-grid">
+          <article class="service s1"><div class="service-info"><small>Sacadas</small><strong>Sacadas de vidro</strong><span>Montagem, fechamento e manutenção.</span><a href="https://wa.me/5511940365195?text=Ol%C3%A1%2C%20gostaria%20de%20or%C3%A7amento%20para%20sacada%20de%20vidro." target="_blank" rel="noreferrer">Pedir orçamento →</a></div></article>
+          <article class="service s2"><div class="service-info"><small>Banheiro</small><strong>Box de banheiro</strong><span>Box sob medida com acabamento profissional.</span><a href="https://wa.me/5511940365195?text=Ol%C3%A1%2C%20gostaria%20de%20or%C3%A7amento%20para%20box%20de%20banheiro." target="_blank" rel="noreferrer">Pedir orçamento →</a></div></article>
+          <article class="service s3"><div class="service-info"><small>Janelas</small><strong>Janelas de vidro</strong><span>Instalação e manutenção de vidros e janelas.</span><a href="https://wa.me/5511940365195?text=Ol%C3%A1%2C%20gostaria%20de%20or%C3%A7amento%20para%20janela%20de%20vidro." target="_blank" rel="noreferrer">Pedir orçamento →</a></div></article>
+          <article class="service s4"><div class="service-info"><small>Manutenção</small><strong>Manutenção de vidros</strong><span>Ajustes, reparos e troca de componentes.</span><a href="https://wa.me/5511940365195?text=Ol%C3%A1%2C%20gostaria%20de%20or%C3%A7amento%20para%20manuten%C3%A7%C3%A3o%20de%20vidros." target="_blank" rel="noreferrer">Pedir orçamento →</a></div></article>
+          <article class="service s5"><div class="service-info"><small>Projeto</small><strong>Projetos sob medida</strong><span>Soluções personalizadas para cada ambiente.</span><a href="https://wa.me/5511940365195?text=Ol%C3%A1%2C%20gostaria%20de%20or%C3%A7amento%20para%20um%20projeto%20em%20vidro%20sob%20medida." target="_blank" rel="noreferrer">Pedir orçamento →</a></div></article>
+          <article class="service s6"><div class="service-info"><small>Portas</small><strong>Portas de vidro</strong><span>Vidros para entrada, divisão e ambientes internos.</span><a href="https://wa.me/5511940365195?text=Ol%C3%A1%2C%20gostaria%20de%20or%C3%A7amento%20para%20porta%20de%20vidro." target="_blank" rel="noreferrer">Pedir orçamento →</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="container about-layout">
+        <div class="about-photo"></div>
+        <div class="about-card">
+          <div class="label">Sobre a CB Vidros</div>
+          <h2>Atendimento em vidros para casas, apartamentos e ambientes sob medida</h2>
+          <p>A CB Vidros atua com montagem e manutenção de sacadas, box, janelas e soluções em vidro para clientes de Santo André e região.</p>
+          <p>O objetivo é entregar um atendimento prático, direto pelo WhatsApp, com apresentação profissional dos serviços e facilidade para o cliente solicitar orçamento.</p>
+          <div class="features">
+            <div class="feature"><strong>Atendimento local</strong><span>Jardim Santo André e região.</span></div>
+            <div class="feature"><strong>Orçamento rápido</strong><span>Envie fotos, medidas e detalhes pelo WhatsApp.</span></div>
+            <div class="feature"><strong>Sob medida</strong><span>Soluções para sacadas, box e janelas.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="processo">
+      <div class="container">
+        <div class="section-head"><div><div class="label">Como funciona</div><h2>Do primeiro contato ao orçamento</h2></div><p>Uma explicação simples ajuda o cliente a entender o processo e chamar com mais segurança.</p></div>
+        <div class="process-grid">
+          <div class="step"><b>1</b><h3>Cliente chama</h3><p>O cliente clica no WhatsApp e informa o serviço desejado.</p></div>
+          <div class="step"><b>2</b><h3>Envia detalhes</h3><p>Pode mandar foto, medida, endereço e necessidade do ambiente.</p></div>
+          <div class="step"><b>3</b><h3>Recebe orientação</h3><p>A CB Vidros analisa e orienta sobre a melhor solução.</p></div>
+          <div class="step"><b>4</b><h3>Orçamento</h3><p>O orçamento é combinado diretamente pelo atendimento.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="galeria">
+      <div class="container">
+        <div class="section-head"><div><div class="label">Galeria</div><h2>Fotos para apresentar qualidade e acabamento</h2></div><p>Suba fotos reais dos trabalhos na pasta <b>imagens</b> do GitHub usando os nomes indicados.</p></div>
+        <div class="gallery-grid">
+          <article class="work g1"><div class="work-info"><small>Trabalho</small><strong>Sacada de vidro</strong></div></article>
+          <article class="work g2"><div class="work-info"><small>Box</small><strong>Banheiro planejado</strong></div></article>
+          <article class="work g3"><div class="work-info"><small>Janela</small><strong>Vidro instalado</strong></div></article>
+          <article class="work g4"><div class="work-info"><small>Manutenção</small><strong>Serviço técnico</strong></div></article>
+          <article class="work g5"><div class="work-info"><small>Projeto</small><strong>Solução sob medida</strong></div></article>
+          <article class="work g6"><div class="work-info"><small>Ambiente</small><strong>Vidros residenciais</strong></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote" id="orcamento">
+      <div class="container quote-box">
+        <div class="quote-copy"><div class="label">Orçamento</div><h2>Solicite seu orçamento pelo WhatsApp</h2><p>Preencha rapidamente o tipo de serviço e o site gera uma mensagem pronta para enviar para a CB Vidros.</p></div>
+        <form class="form" id="quoteForm">
+          <h3>Pedido rápido</h3><p>Informe o serviço desejado.</p>
+          <div class="field"><label for="name">Nome</label><input id="name" type="text" placeholder="Seu nome" /></div>
+          <div class="field"><label for="service">Serviço</label><select id="service"><option>Sacada de vidro</option><option>Box de banheiro</option><option>Janela de vidro</option><option>Manutenção de vidros</option><option>Porta de vidro</option><option>Projeto sob medida</option></select></div>
+          <div class="field"><label for="details">Detalhes</label><textarea id="details" placeholder="Ex: medida aproximada, local da instalação, bairro ou foto que pretende enviar."></textarea></div>
+          <button class="btn whats" type="submit">Abrir WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="container">
+        <div class="section-head"><div><div class="label">Contato</div><h2>Localização e atendimento direto</h2></div><p>Informações da CB Vidros para facilitar o contato e a solicitação de orçamento.</p></div>
+        <div class="contact-layout">
+          <div class="panel"><h3>CB Vidros</h3><div class="stars">★★★★★</div><p class="muted">Montagem e manutenção de sacadas, janelas, box e projetos em vidro.</p></div>
+          <div class="panel"><h3>Informações</h3><ul class="contact-list"><li><b>Endereço:</b> R. das Carmelitas - Jardim Santo André, Santo André - SP, 09132-110</li><li><b>WhatsApp:</b> (11) 94036-5195</li><li><b>Categoria:</b> Vidraçaria</li><li><b>Horário:</b> Aberto • Fecha às 17:00</li><li><b>Plus Code:</b> 7FWX+W7 Jardim Santo André, Santo André - SP</li></ul><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px"><a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=R.%20das%20Carmelitas%20Jardim%20Santo%20Andr%C3%A9%20Santo%20Andr%C3%A9%20SP" target="_blank" rel="noreferrer">Abrir no Maps</a><a class="btn dark" href="tel:+5511940365195">Ligar agora</a></div></div>
+        </div>
+        <div class="map"><div><strong>Jardim Santo André</strong><span>R. das Carmelitas — atendimento para serviços em vidro</span></div></div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="section-head"><div><div class="label">Dúvidas comuns</div><h2>Perguntas frequentes</h2></div><p>Respostas simples para aumentar a confiança antes do contato.</p></div>
+        <div class="faq-grid">
+          <details open><summary>Vocês fazem orçamento pelo WhatsApp?</summary><p>Sim. O cliente pode enviar foto, medida e detalhes do serviço diretamente pelo WhatsApp.</p></details>
+          <details><summary>Quais serviços aparecem no site?</summary><p>Sacadas de vidro, box de banheiro, janelas de vidro, portas, manutenção e projetos sob medida.</p></details>
+          <details><summary>Onde fica a CB Vidros?</summary><p>R. das Carmelitas - Jardim Santo André, Santo André - SP, 09132-110.</p></details>
+          <details><summary>Atendem manutenção?</summary><p>Sim, o site destaca montagem e manutenção de sacadas, janelas e demais serviços em vidro.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid"><div><strong>CB Vidros</strong><p>Montagem e manutenção de sacadas, box, janelas e soluções em vidro.</p></div><div><strong>Contato</strong><p>WhatsApp: <a href="https://wa.me/5511940365195" target="_blank" rel="noreferrer">(11) 94036-5195</a></p><p>Categoria: Vidraçaria</p></div><div><strong>Endereço</strong><p>R. das Carmelitas - Jardim Santo André, Santo André - SP</p></div></div><div class="container copy">© <span id="year"></span> CB Vidros. Todos os direitos reservados.</div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5511940365195?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20CB%20Vidros%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noreferrer">💬 Pedir orçamento</a>
+
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const mobileMenu=document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click',()=>mobileMenu.classList.toggle('open'));
+    mobileMenu?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mobileMenu.classList.remove('open')));
+
+    document.getElementById('quoteForm')?.addEventListener('submit',e=>{
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim()||'Cliente';
+      const service=document.getElementById('service').value;
+      const details=document.getElementById('details').value.trim()||'Gostaria de passar mais detalhes pelo WhatsApp.';
+      const msg=`Olá, meu nome é ${name}. Vim pelo site da CB Vidros e gostaria de solicitar um orçamento para: ${service}. Detalhes: ${details}`;
+      window.open(`https://wa.me/5511940365195?text=${encodeURIComponent(msg)}`,'_blank');
+    });
+
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
